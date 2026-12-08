@@ -1,0 +1,55 @@
+{
+  "name": "korean-realestate-report",
+  "version": "1.0.0",
+  "description": "지번 정보로 토지·건물 대장 정보와 도면을 모은 부동산종합보고서(PDF)를 만드는 Node.js 라이브러리 | Generate a comprehensive Korean real estate report PDF from a parcel address.",
+  "keywords": [
+    "korean",
+    "korea",
+    "real-estate-report",
+    "land-register",
+    "building-register",
+    "property-report",
+    "부동산종합보고서",
+    "토지대장",
+    "건축물대장",
+    "부동산보고서",
+    "지적도",
+    "토지이용정보",
+    "부동산PDF",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/realestate_report?utm_source=npm&utm_medium=lib&utm_campaign=korean-realestate-report",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-realestate-report.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-realestate-report/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
